@@ -17,15 +17,34 @@ r = relu_roast(Bean(), Physics(bed_efficiency=0.85), Method(), gas_flow=0.6, ram
 r.status, r.events.first_crack, r.outcomes
 ```
 
-Generate a training dataset (coffees from nine origin/process types, roasters and plausible heat profiles; 7-16 min
-roasts; 100,000 balanced roasts take about 80 min on 16 cores):
+### Reproduce the frozen v1 dataset
+
+The dataset shared with the group (`roastsim_v1.zip`) is rebuilt exactly by one script:
 
 ```bash
-.venv/bin/python -m roastsim.dataset --n 100000 --out runs/v1 --seed 0 --balance
+tools/generate_v1.sh                 # ~1 h on 16 cores, ~1.2 GB in runs/v1/
+WORKERS=8 tools/generate_v1.sh       # other core counts give the same data, just slower
+.venv/bin/python tools/package_v1.py # optional: pack runs/release/roastsim_v1.zip
 ```
 
-`runs/v1/curves.npz` holds BT, ET and rate of rise on a 1 s grid (zero-padded, `length` per
-roast); `runs/v1/roasts.jsonl` holds each roast's inputs, events and outcomes, including the
+It writes seven splits: `train_00`–`train_04` (20,000 roasts each, seeds 1–5), `val` (10,000,
+seed 11) and `test` (10,000, seed 12). Each split's `curves.npz` and `roasts.jsonl` are
+byte-identical to the shared release, so they match its `SHA256SUMS`. `summary.json` differs
+only in `seconds` (run time) and `workers`, which also means the zip's own checksum won't match.
+How to load the data: [tools/dataset_package/README.md](tools/dataset_package/README.md).
+
+### Generate your own dataset
+
+Coffees from nine origin/process types, roasters and plausible heat profiles, 7–16 min roasts.
+Change `--n`, `--seed`, `--noise` (°C on BT/ET) or add `--balance` (equal counts per color
+tenth); 100,000 balanced roasts take about 80 min on 16 cores:
+
+```bash
+.venv/bin/python -m roastsim.dataset --n 100000 --out runs/mine --seed 0 --balance
+```
+
+Each output folder's `curves.npz` holds BT, ET and rate of rise on a 1 s grid (zero-padded, `length` per
+roast); `roasts.jsonl` holds each roast's inputs, events and outcomes, including the
 target `roast_degree` (ground L* after the drop, 0 = L* 35, 1 = L* 17). See docs/GUIDE.md,
 "Making a dataset".
 
