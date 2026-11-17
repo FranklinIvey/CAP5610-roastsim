@@ -1,0 +1,15 @@
+# source: Schenker S. (2000) Investigations on the hot air roasting of coffee beans. Diss. ETH No. 13620
+# figure: Fig. 9 (bottom) (thesis p. 61; PDF p. 73)
+# coffee: C. arabica, Costa Rica, wet-processed; original 11.1 g/100 g wb
+# process: LTLT isothermal, air 220 °C; fluidized-bed hot-air lab roaster, 100 g, air 1.08 m3/min (2.3 m/s)
+# quantity: water content, g water / 100 g bean (wet basis) [wb]
+# read by eye from a 220-500 dpi render; accuracy ±0.2 g/100 g, ±3 s
+t_s,value
+0,11.1
+120,6.5
+240,4.05
+360,2.2
+480,1.6
+600,1.35
+720,1.2
+840,1.1

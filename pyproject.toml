@@ -1,0 +1,19 @@
+[project]
+name = "roastsim"
+version = "0.0.1"
+description = "Physics-based coffee roast simulator for generating synthetic training data"
+requires-python = ">=3.11"
+dependencies = ["numpy", "scipy"]
+
+[project.optional-dependencies]
+dev = ["pytest", "matplotlib"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["roastsim"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

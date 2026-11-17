@@ -1,0 +1,24 @@
+# source: Schenker S. (2000) Investigations on the hot air roasting of coffee beans. Diss. ETH No. 13620
+# figure: Fig. 6 ('LTLT: Bean') (thesis p. 56; PDF p. 68)
+# coffee: C. arabica, Colombia
+# process: LTLT isothermal, air 220 °C; fluidized-bed hot-air lab roaster, 100 g, air 1.08 m3/min (2.3 m/s)
+# quantity: bean core temperature (thermocouple implanted in the bean, Fig. 3) [°C]
+# read by eye from a 220-500 dpi render; accuracy ±5 °C, ±3 s
+t_s,value
+0,23
+10,63
+20,95
+30,116
+40,135
+50,150
+60,160
+75,177
+90,185
+100,189
+130,195
+170,199
+220,204
+270,206
+400,207
+600,208
+720,209

@@ -1,0 +1,26 @@
+# source: Schenker S. (2000) Investigations on the hot air roasting of coffee beans. Diss. ETH No. 13620
+# figure: Fig. 7a ('MP2, bean core (n=2), position B') (thesis p. 57; PDF p. 69)
+# coffee: commercial blend of 100 % C. arabica
+# process: industrial Probat RZ3500Y, 320 kg
+# quantity: bean core temperature (thermocouple implanted in the bean, Fig. 3) [°C]
+# read by eye from a 220-500 dpi render; accuracy ±3 °C, ±3 s
+t_s,value
+0,39
+5,40
+10,50
+15,60
+20,67
+30,77
+40,86
+50,97
+60,106
+75,120
+100,140
+125,155
+150,170
+175,180
+200,190
+225,198
+250,205
+260,209
+275,212

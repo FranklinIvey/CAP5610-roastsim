@@ -1,0 +1,19 @@
+# source: Schenker S. (2000) Investigations on the hot air roasting of coffee beans. Diss. ETH No. 13620
+# figure: Fig. 9 (bottom) (thesis p. 61; PDF p. 73)
+# coffee: C. arabica, Costa Rica, wet-processed; original 11.1 g/100 g wb
+# process: HTST isothermal, air 260 °C; fluidized-bed hot-air lab roaster, 100 g, air 1.08 m3/min (2.3 m/s)
+# quantity: water content, g water / 100 g bean (wet basis) [wb]
+# read by eye from a 220-500 dpi render; accuracy ±0.2 g/100 g, ±3 s
+# note: beyond ~185 s the bean temperature is not reported (Fig. 6 HTST ends at drop); the fit uses t <= 180 s
+t_s,value
+0,11.1
+30,8.4
+60,7.1
+90,4.35
+120,2.85
+150,2.05
+180,1.65
+210,1.35
+240,1.15
+270,1
+300,0.95

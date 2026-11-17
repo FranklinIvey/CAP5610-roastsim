@@ -1,0 +1,217 @@
+{
+  "current_constants": {
+    "params": {
+      "A": 922.2000000000004,
+      "B": 2500.0,
+      "n": 2.0,
+      "s_blend": 0.7468222812046581
+    },
+    "moisture_rmse": 0.41174686746497907,
+    "runs": [
+      {
+        "run": "Costa Rica HTST 11.1%",
+        "kind": "moisture",
+        "rmse": 2.344437285068484,
+        "bias": 2.3135562112931662,
+        "fitted": false
+      },
+      {
+        "run": "Blend HTST 11.2%",
+        "kind": "moisture",
+        "rmse": 2.036508074927663,
+        "bias": 1.8640009408281208,
+        "fitted": false
+      },
+      {
+        "run": "Costa Rica LTLT 11.1%",
+        "kind": "moisture",
+        "rmse": 0.32723630786615315,
+        "bias": -0.1645633577540456,
+        "fitted": true
+      },
+      {
+        "run": "Blend LTLT 11.2%",
+        "kind": "moisture",
+        "rmse": 0.503200610848634,
+        "bias": -0.2554496593866999,
+        "fitted": true
+      },
+      {
+        "run": "Costa Rica LTLT 14.4%",
+        "kind": "moisture",
+        "rmse": 0.27944328933757717,
+        "bias": -0.08484347998154816,
+        "fitted": true
+      },
+      {
+        "run": "Costa Rica LTLT 7.3%",
+        "kind": "moisture",
+        "rmse": 0.22317890132789248,
+        "bias": 0.05076174481606529,
+        "fitted": true
+      },
+      {
+        "run": "Costa Rica LTLT 5%",
+        "kind": "moisture",
+        "rmse": 0.31050878827766565,
+        "bias": -0.17526651693254675,
+        "fitted": true
+      },
+      {
+        "run": "Blend Probat 320 kg",
+        "kind": "moisture",
+        "rmse": 0.5584323689668276,
+        "bias": 0.26473058969060026,
+        "fitted": true
+      }
+    ],
+    "half_water_lab_ltlt": {
+      "t": 124.5,
+      "T": 193.9
+    }
+  },
+  "n2": {
+    "params": {
+      "A": 920.0627027275928,
+      "B": 2536.0702731733154,
+      "n": 2.0,
+      "s_blend": 0.8128941882434495
+    },
+    "moisture_rmse": 0.39925246345224175,
+    "runs": [
+      {
+        "run": "Costa Rica HTST 11.1%",
+        "kind": "moisture",
+        "rmse": 2.5292588936191485,
+        "bias": 2.494236177373893,
+        "fitted": false
+      },
+      {
+        "run": "Blend HTST 11.2%",
+        "kind": "moisture",
+        "rmse": 2.02919330501349,
+        "bias": 1.8588207509597525,
+        "fitted": false
+      },
+      {
+        "run": "Costa Rica LTLT 11.1%",
+        "kind": "moisture",
+        "rmse": 0.24855987241885097,
+        "bias": -0.03038054942590123,
+        "fitted": true
+      },
+      {
+        "run": "Blend LTLT 11.2%",
+        "kind": "moisture",
+        "rmse": 0.5070962939856697,
+        "bias": -0.26136324379365,
+        "fitted": true
+      },
+      {
+        "run": "Costa Rica LTLT 14.4%",
+        "kind": "moisture",
+        "rmse": 0.23919886120943518,
+        "bias": 0.07506939544056038,
+        "fitted": true
+      },
+      {
+        "run": "Costa Rica LTLT 7.3%",
+        "kind": "moisture",
+        "rmse": 0.2561175372481545,
+        "bias": 0.15247224450444616,
+        "fitted": true
+      },
+      {
+        "run": "Costa Rica LTLT 5%",
+        "kind": "moisture",
+        "rmse": 0.2675439533923083,
+        "bias": -0.09766769203266967,
+        "fitted": true
+      },
+      {
+        "run": "Blend Probat 320 kg",
+        "kind": "moisture",
+        "rmse": 0.5559809533878738,
+        "bias": 0.273597688056526,
+        "fitted": true
+      }
+    ],
+    "half_water_lab_ltlt": {
+      "t": 131.0,
+      "T": 195.1
+    }
+  },
+  "n_free": {
+    "params": {
+      "A": 322.42423376532986,
+      "B": 2215.3623002623503,
+      "n": 1.881795898523971,
+      "s_blend": 0.8178101853032897
+    },
+    "moisture_rmse": 0.3947252277126908,
+    "runs": [
+      {
+        "run": "Costa Rica HTST 11.1%",
+        "kind": "moisture",
+        "rmse": 2.6102107068309435,
+        "bias": 2.5659021112479055,
+        "fitted": false
+      },
+      {
+        "run": "Blend HTST 11.2%",
+        "kind": "moisture",
+        "rmse": 2.1397843400688332,
+        "bias": 1.9508413001388238,
+        "fitted": false
+      },
+      {
+        "run": "Costa Rica LTLT 11.1%",
+        "kind": "moisture",
+        "rmse": 0.21951737397849144,
+        "bias": -0.04457232832858977,
+        "fitted": true
+      },
+      {
+        "run": "Blend LTLT 11.2%",
+        "kind": "moisture",
+        "rmse": 0.4909022841188059,
+        "bias": -0.25700016687659916,
+        "fitted": true
+      },
+      {
+        "run": "Costa Rica LTLT 14.4%",
+        "kind": "moisture",
+        "rmse": 0.22536569343493698,
+        "bias": 0.08661759394215718,
+        "fitted": true
+      },
+      {
+        "run": "Costa Rica LTLT 7.3%",
+        "kind": "moisture",
+        "rmse": 0.22037889489776505,
+        "bias": 0.10742820952358044,
+        "fitted": true
+      },
+      {
+        "run": "Costa Rica LTLT 5%",
+        "kind": "moisture",
+        "rmse": 0.28418462422698154,
+        "bias": -0.15914949668352832,
+        "fitted": true
+      },
+      {
+        "run": "Blend Probat 320 kg",
+        "kind": "moisture",
+        "rmse": 0.5744947624191673,
+        "bias": 0.23494618443603935,
+        "fitted": true
+      }
+    ],
+    "half_water_lab_ltlt": {
+      "t": 134.0,
+      "T": 195.4
+    }
+  },
+  "ltlt_stretch": 1.2093749999999999,
+  "chosen": "current_constants"
+}

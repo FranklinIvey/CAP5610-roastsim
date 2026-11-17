@@ -1,0 +1,17 @@
+# source: Schenker S. (2000) Investigations on the hot air roasting of coffee beans. Diss. ETH No. 13620
+# figure: Fig. 12 (middle) (thesis p. 64; PDF p. 76)
+# coffee: C. arabica, Costa Rica, wet-processed; adjusted to 14.4 g/100 g wb (original 11.1)
+# process: LTLT isothermal, air 220 °C; fluidized-bed hot-air lab roaster, 100 g, air 1.08 m3/min (2.3 m/s)
+# quantity: organic roast loss ORL, % of green dry matter (Schenker eq. 2: ORL = 100 - (100 - RL) dm_roast/dm_green)
+# read by eye from a 220 dpi render; accuracy ±0.4 %, ±5 s
+# note: caption says HTST; treated as LTLT (220 °C), see schenker2000_fig12_*_moisture.csv
+# note: the four series overlap within ~0.5 %; read from the shared markers
+t_s,value
+0,0
+120,0.7
+240,2.9
+360,4.3
+480,5.2
+600,5.8
+720,6.2
+840,6.6

@@ -1,0 +1,19 @@
+# source: Schenker S. (2000) Investigations on the hot air roasting of coffee beans. Diss. ETH No. 13620
+# figure: Fig. 10 (thesis p. 62; PDF p. 74)
+# coffee: commercial blend of 100 % C. arabica
+# process: industrial Probat RZ3500Y, 320 kg, 3-stage (air flow reduced in stages 2-3)
+# quantity: water content, g water / 100 g bean (wet basis) [wb]
+# read by eye from a 220-500 dpi render; accuracy ±0.2 g/100 g, ±3 s
+# note: bean core temperature for this process: schenker2000_fig7_probat_core_temp.csv
+t_s,value
+0,11.2
+30,10.6
+60,10.4
+90,10
+120,8.6
+150,7.25
+180,6.4
+210,5.9
+240,4.3
+270,3.45
+275,3.35

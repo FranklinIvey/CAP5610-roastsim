@@ -1,0 +1,9 @@
+.venv/
+.venv-fm/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+/data/
+runs/
+docs/papers/

@@ -1,0 +1,11 @@
+# Foundation-model environment, separate from the simulator's .venv:
+#   python3 -m venv .venv-fm
+#   .venv-fm/bin/pip install torch --index-url https://download.pytorch.org/whl/cpu
+#   .venv-fm/bin/pip install -r embed/requirements.txt
+# Versions used 2026-11-02 (Python 3.14.8, CPU only): torch 2.15.0+cpu
+chronos-forecasting==2.3.2
+transformers==5.22.1
+umap-learn==0.5.12
+scikit-learn==1.9.1
+matplotlib==3.11.2
+numpy==2.5.4
